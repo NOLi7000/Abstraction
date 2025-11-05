@@ -1,7 +1,7 @@
 public class Main {
     public static void main(String[] args) {
         
-        Book book1 = new Book("Java Programming", 45.0, "John Doe");
+        Book book1 = new Book("Java Programmings", 45.0, "John Doe");
         Electronic laptop = new Electronic("Laptops", 850.0, 24);
 
         System.out.println("=== BOOK DETAILS ===");
