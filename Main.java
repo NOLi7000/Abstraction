@@ -6,11 +6,11 @@ public class Main {
 
         System.out.println("=== BOOK DETAILS ===");
         book1.displayDetails();
-        System.out.println("Final Prices (with 15% tax): $" + book1.computeFinalPrice(10));
+        System.out.println("Final Prices (with 15% taxes): $" + book1.computeFinalPrice(10));
         System.out.println();
 
         System.out.println("=== ELECTRONICS ITEM DETAILS ===");
         laptop.displayDetails();
-        System.out.println("Final Prices (with 15% tax): $" + laptop.computeFinalPrice(15));
+        System.out.println("Final Prices (with 15% taxes): $" + laptop.computeFinalPrice(15));
     }
 }
