@@ -9,7 +9,7 @@ public class Main {
         System.out.println("Final Price (with 15% tax): $" + book1.computeFinalPrice(10));
         System.out.println();
 
-        System.out.println("=== ELECTRONIC ITEM DETAILS ===");
+        System.out.println("=== ELECTRONICS ITEM DETAILS ===");
         laptop.displayDetails();
         System.out.println("Final Prices (with 15% tax): $" + laptop.computeFinalPrice(15));
     }
