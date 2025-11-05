@@ -11,6 +11,6 @@ public class Main {
 
         System.out.println("=== ELECTRONIC ITEM DETAILS ===");
         laptop.displayDetails();
-        System.out.println("Final Price (with 15% tax): $" + laptop.computeFinalPrice(15));
+        System.out.println("Final Prices (with 15% tax): $" + laptop.computeFinalPrice(15));
     }
 }
