@@ -1,0 +1,16 @@
+public class Main {
+    public static void main(String[] args) {
+        
+        Book book1 = new Book("Java Programming", 45.0, "John Doe");
+        Electronic laptop = new Electronic("Laptop", 850.0, 24);
+
+        System.out.println("=== BOOK DETAILS ===");
+        book1.displayDetails();
+        System.out.println("Final Price (with 10% tax): $" + book1.computeFinalPrice(10));
+        System.out.println();
+
+        System.out.println("=== ELECTRONIC ITEM DETAILS ===");
+        laptop.displayDetails();
+        System.out.println("Final Price (with 15% tax): $" + laptop.computeFinalPrice(15));
+    }
+}
