@@ -6,7 +6,7 @@ public class Main {
 
         System.out.println("=== BOOK DETAILS ===");
         book1.displayDetails();
-        System.out.println("Final Prices (with 15% taxes): $" + book1.computeFinalPrice(10));
+        System.out.println("Final Prices (with 20% taxes): $" + book1.computeFinalPrice(10));
         System.out.println();
 
         System.out.println("=== ELECTRONICS ITEM DETAILS ===");
